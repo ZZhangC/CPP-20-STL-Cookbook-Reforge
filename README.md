@@ -7,14 +7,15 @@
 <a><img src="cover.png" alt="C++20 STL Cookbook" height="256px" align="right"></a>
 
 * 作者：Bill Weinman 
-* 译者：陈晓伟
+* 原译者：陈晓伟
+* 校对：ZZhangC
 * 首次发布时间：2022年5月27日([来源](https://www.amazon.com/20-STL-Cookbook-Leverage-real-world/dp/1803248718/ref=sr_1_3?keywords=Modern+CMake+for+C%2B%2B&qid=1661265799&s=books&sr=1-3))
 
 > 翻译是译者用自己的思想，换一种语言，对原作者想法的重新阐释。鉴于我的学识所限，误解和错译在所难免。如果你能买到本书的原版，且有能力阅读英文，请直接去读原文。因为与之相较，我的译文可能根本不值得一读。
 >
 > <p align="right"> — 云风，程序员修炼之道第2版译者</p>
 
-PDF可在本库的[Release页面](https://github.com/xiaoweiChen/CPP-20-STL-Cookbook/releases)获取。
+PDF可在本库的[Release页面](https://github.com/ZZhangC/CPP-20-STL-Cookbook-Reforge/releases)获取。
 
 ## 本书概述
 
@@ -70,9 +71,8 @@ PDF可在本库的[Release页面](https://github.com/xiaoweiChen/CPP-20-STL-Cook
 ## 本书相关
 
 * github地址：https://github.com/xiaoweiChen/CPP-20-STL-Cookbook
-* 译文的LaTeX 环境配置：https://www.cnblogs.com/1625--H/p/11524968.html 
+* 原译文的LaTeX 环境配置：https://www.cnblogs.com/1625--H/p/11524968.html 
   * 禁用拼写检查：https://blog.csdn.net/weixin_39278265/article/details/87931348
 
 * vscode中配置latex：https://blog.csdn.net/Ruins_LEE/article/details/123555016
 * 原书示例：https://github.com/PacktPublishing/CPP-20-STL-Cookbook
-
